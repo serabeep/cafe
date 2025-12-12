@@ -5,9 +5,7 @@ const path = require('path');
 
 const app = express();
 const PORT = 3000;
-
 const MONGO_URI = 'mongodb://localhost:27017/MyCafeDB';
-
 mongoose.connect(MONGO_URI)
     .then(() => console.log('MongoDB успешно подключен!'))
     .catch(err => console.error('Ошибка подключения к MongoDB:', err));
@@ -40,7 +38,6 @@ app.post('/api/reserve', async (req, res) => {
 
              return res.status(400).json({ success: false, message: `Стол №${tableNumber} уже занят.` });
         }
-
 
         const newReservation = new Reservation({ clientName, tableNumber, timeSlot });
         await newReservation.save();

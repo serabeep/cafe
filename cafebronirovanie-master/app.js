@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
         bookingForm.addEventListener('submit', handleBooking);
     }
 });
-
 async function handleBooking(e) {
     e.preventDefault();
 
@@ -29,9 +28,7 @@ async function handleBooking(e) {
         );
         return;
     }
-    
     const reservationData = { clientName, tableNumber, timeSlot };
-
     try {
         const response = await fetch(`${API_BASE_URL}/reserve`, {
             method: 'POST',
