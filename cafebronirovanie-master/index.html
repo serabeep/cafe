@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафе "Уютный Уголок"</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>☕ Кафе "Уютный Столик"</h1>
+        
+        <div class="cafe-info">
+            <p>
+                <i class="fas fa-map-marker-alt"></i> 
+                **Адрес:** г. Екатеринбург, ул. Малышева, д. 51 (ТЦ "Алатырь")
+            </p>
+            <p>
+                <i class="fas fa-phone"></i> 
+                **Телефон:** +7 (343) 123-45-67
+            </p>
+            <p>
+                <i class="fas fa-clock"></i> 
+                **Часы работы:** Ежедневно с 10:00 до 23:00
+            </p>
+        </div>
+        
+    </header> <main> <section id="cafe-description">
+            <h2>Добро пожаловать в "Уютный Уголок"!</h2>
+            <p>
+                Наше кафе — идеальное место для тех, кто ценит покой, аромат свежесваренного кофе и домашнюю выпечку. У нас вы найдете мягкие диваны, приглушенный свет и легкую фоновую музыку, создающую идеальную атмосферу для работы, свидания или встречи с друзьями. 
+            </p>
+            <p>
+                Мы предлагаем широкий выбор авторских напитков, сытных завтраков и изысканных десертов. Ждем вас!
+            </p>
+            
+            <blockquote>
+                "Место, где время замедляет свой бег."
+            </blockquote>
+        </section>
+
+        <hr>
+
+        <section id="cafe-menu">
+            <h2>📜 Наше Меню</h2>
+            
+            <div class="menu-container">
+                
+                <div class="menu-category">
+                    <h3>☕ Напитки (Кофе)</h3>
+                    <ul>
+                        <li>**Эспрессо** (Классический / Двойной) - 150 ₽</li>
+                        <li>**Капучино** (Нежный, с пышной пенкой) - 250 ₽</li>
+                        <li>**Латте "Уютный Уголок"** (С карамелью и корицей) - 280 ₽</li>
+                        <li>**Флэт Уайт** (Крепкий, двойной) - 270 ₽</li>
+                        <li>**Раф с лавандой** - 320 ₽</li>
+                    </ul>
+                </div>
+                
+                <div class="menu-category">
+                    <h3>🍰 Выпечка и Десерты</h3>
+                    <ul>
+                        <li>**Классический Чизкейк** (Нью-Йорк) - 350 ₽</li>
+                        <li>**Круассан** (Масло / Миндаль) - 180 / 220 ₽</li>
+                        <li>**Морковный торт** (Сливочный крем) - 380 ₽</li>
+                        <li>**Макаронс** (В ассортименте, 1 шт.) - 100 ₽</li>
+                    </ul>
+                </div>
+                
+                <div class="menu-category">
+                    <h3>🍽️ Основные Блюда (Завтраки до 16:00)</h3>
+                    <ul>
+                        <li>**Сырники** (Со сметаной и ягодами) - 450 ₽</li>
+                        <li>**Авокадо-тост** (С яйцом пашот) - 520 ₽</li>
+                        <li>**Овсяная каша** (С фруктами и орехами) - 380 ₽</li>
+                        <li>**Киш Лорен** (С курицей и грибами) - 490 ₽</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="reservation-module">
+            <h2>Бронирования</h2>
+                <form id="bookingForm">
+                    <label for="clientName">Ваше имя:</label>
+                    <input type="text" id="clientName" required> 
+
+                    <label for="tableNumber">Номер стола (1-8):</label>
+                    <input type="number" id="tableNumber" min="1" max="8" required>
+                    
+                    <label for="timeSlot">Время:</label>
+                    <input type="time" id="timeSlot" required> 
+
+                    <button type="submit">Забронировать</button>
+                </form>
+            <p id="message"></p>
+        </section>
+
+        <hr>
+        
+
+
+    </main> <footer>
+        <p>&copy; 2025 Cafe Project | Кафе "Уютный Уголок"</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
